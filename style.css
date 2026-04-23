@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    text-align: center;
+}
+.textomey {
+    color: red;
+    display: flex;
+    text-align: center;
+}
+.textomey:hover {
+    color: blueviolet;
+}
+.textomanu {
+    color: yellow;
+    display: flex;
+    text-align: center;
+}
+.textomanu:hover {
+    color: green;
+}
+.container {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.tudodamey {
+    align-items: center;
+}
+.damey {
+    
+    align-items: center;
+}
+
+
